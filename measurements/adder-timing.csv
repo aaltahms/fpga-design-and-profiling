@@ -1,0 +1,10 @@
+architecture,bits,setup_slack_ns,hold_slack_ns,timing_evidence
+RCA,16,0.585,0.245,routed
+CSA,16,4.193,0.324,routed
+CLA,16,5.097,0.207,implemented
+RCA,32,-7.96,0.226,implemented; full archived routed timing corroborates new screenshot
+CSA,32,3.479,0.199,implemented screenshot; full path delay not recorded
+CLA,32,3.525,0.188,timing has placed paths; utilization stage unspecified
+RCA,64,-24.692,0.210,implemented screenshot; full path delay not recorded
+CSA,64,1.608,0.235,implemented screenshot; full path delay not recorded
+CLA,64,4.04,0.141,preliminary timing; unplaced paths
