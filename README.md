@@ -1,9 +1,12 @@
 # FPGA design and profiling
 
-University of Guelph embedded reconfigurable computing labs covering structural VHDL, static timing, hardware/software profiling, and high-level synthesis. The team designed or evaluated the systems described here. This portfolio edition includes recovered RTL, a simulation runner, and measurement tables for independent inspection.
+**[Start with the Nexys A7 matrix multiplier](matrix.md)**. The pipelined design took 31 cycles with one DSP. Unrolling the product loop used three DSPs and took 43 cycles. The design note walks through the schedule, the cost in logic and what we verified on the board.
+
+These University of Guelph team projects cover structural VHDL, static timing, hardware/software profiling and high-level synthesis. The individual experiments below include RTL, simulation tests and measurements.
 
 | Project | Hardware or tool | Evidence |
 | --- | --- | --- |
+| 3 × 3 matrix multiplier | Nexys A7, VHDL and C++ HLS | [Board results and four schedules](matrix.md) |
 | Four-bit arithmetic unit and two-lane SIMD core | Artix-7, Nexys A7, VHDL | [RTL](simd/rtl/) · [Testbenches](simd/test/) |
 | Adder architecture comparison | Vivado, 100 MHz target | [Slack for nine configurations](measurements/adder-timing.csv) |
 | Matrix profiling and AXI peripherals | Cortex-A9, MicroBlaze, ZedBoard | [Three workload sizes](measurements/zynq-profile.csv) |

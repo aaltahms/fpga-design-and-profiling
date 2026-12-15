@@ -1,0 +1,5 @@
+solution,latency_cycles,interval_cycles,estimated_period_ns,lut,ff,dsp,bram,cosim_cases_passed
+Baseline,79,80,8.18,50,42,1,0,
+Pipeline,31,32,8.18,124,70,1,0,4
+Unroll,43,44,8.18,50,79,3,0,
+Unroll + partition,43,44,9.12,25,73,3,0,4
